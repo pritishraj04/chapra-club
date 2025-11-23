@@ -1,0 +1,44 @@
+.about {
+    padding: 150px 0;
+    text-align: center;
+    background-color: #fcfcfc;
+    background-image: radial-gradient(#e5e5e5 1px, transparent 1px), radial-gradient(#e5e5e5 1px, transparent 1px);
+    background-size: 40px 40px;
+    background-position: 0 0, 20px 20px;
+    position: relative;
+}
+
+/* Optional: Add a subtle overlay to fade it out at edges if needed, 
+   but for now a clean pattern matches the request best. */
+
+.logo {
+    margin-bottom: 40px;
+    color: var(--accent-color);
+    font-size: 2rem;
+    opacity: 0.8;
+}
+
+.text {
+    max-width: 800px;
+    margin: 0 auto;
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    line-height: 1.4;
+    color: var(--primary-color);
+    margin-bottom: 50px;
+}
+
+.link {
+    display: inline-block;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--text-dark);
+    border-bottom: 1px solid var(--text-dark);
+    padding-bottom: 5px;
+    transition: opacity 0.3s ease;
+}
+
+.link:hover {
+    opacity: 0.6;
+}

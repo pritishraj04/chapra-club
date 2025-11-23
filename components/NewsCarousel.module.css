@@ -1,0 +1,53 @@
+.carouselSection {
+    padding: 120px 0;
+    background-color: white;
+    border-top: 1px solid #eee;
+}
+
+.carouselContainer {
+    display: flex;
+    gap: 40px;
+    overflow-x: auto;
+    padding: 20px 0;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+}
+
+.carouselContainer::-webkit-scrollbar {
+    display: none;
+}
+
+.card {
+    min-width: 350px;
+    background: white;
+    border: none;
+    padding: 0;
+    transition: opacity 0.3s ease;
+}
+
+.card:hover {
+    opacity: 0.8;
+}
+
+.date {
+    font-size: 0.7rem;
+    color: #999;
+    font-weight: 700;
+    margin-bottom: 15px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.title {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: var(--primary-color);
+    line-height: 1.3;
+}
+
+.excerpt {
+    font-size: 0.9rem;
+    color: #666;
+    line-height: 1.8;
+}

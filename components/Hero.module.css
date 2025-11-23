@@ -1,0 +1,144 @@
+.heroWrapper {
+    height: 100vh;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #000;
+}
+
+.slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 1.5s ease-in-out;
+    z-index: 1;
+}
+
+.slide.active {
+    opacity: 1;
+    z-index: 2;
+}
+
+.image {
+    object-fit: cover;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.3);
+    z-index: 3;
+}
+
+.content {
+    position: relative;
+    z-index: 10;
+    text-align: center;
+    width: 100%;
+    padding: 0 20px;
+    margin-top: 20vh;
+    /* Push text down slightly */
+}
+
+.cursiveText {
+    font-family: 'Great Vibes', cursive;
+    /* Assuming this font is available or similar */
+    font-size: 3rem;
+    color: #fff;
+    margin-bottom: -20px;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+    position: relative;
+    z-index: 2;
+}
+
+.metallicText {
+    font-family: var(--font-heading);
+    font-size: 6rem;
+    line-height: 0.9;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin: 0;
+
+    /* Metallic Gradient Effect */
+    background: linear-gradient(to bottom,
+            #ffffff 0%,
+            #e0e0e0 20%,
+            #a0a0a0 40%,
+            #ffffff 50%,
+            #808080 60%,
+            #404040 80%,
+            #ffffff 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+
+    /* Chrome/Silver Shine */
+    filter: drop-shadow(0 2px 0px rgba(0, 0, 0, 0.5));
+}
+
+.diamondDivider {
+    margin: 20px 0;
+    color: #fff;
+    font-size: 1.5rem;
+}
+
+.footerText {
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: #fff;
+    margin-top: 10px;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+.indicators {
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 10px;
+    z-index: 20;
+}
+
+.indicator {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    border: 1px solid #fff;
+    background: transparent;
+    cursor: pointer;
+    padding: 0;
+    transition: all 0.3s ease;
+}
+
+.indicator.active {
+    background: #fff;
+    transform: scale(1.2);
+}
+
+@media (max-width: 768px) {
+    .metallicText {
+        font-size: 3.5rem;
+    }
+
+    .cursiveText {
+        font-size: 2rem;
+        margin-bottom: -10px;
+    }
+
+    .footerText {
+        font-size: 0.7rem;
+        letter-spacing: 2px;
+    }
+}
